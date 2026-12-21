@@ -2,7 +2,7 @@
 
 > **Accept this assignment:** [GitHub Classroom Link](https://classroom.github.com/a/0ofsYcmO)
 >
-> **Due:** February 2, 2026 at 11:59 PM EST
+> **Due:** February 10, 2027 at 11:59 PM EST
 >
 > Click the link above to create your private repository for this assignment. Complete your work in Google Colab, then push your notebook to the repository before the deadline.
 
