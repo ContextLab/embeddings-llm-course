@@ -309,6 +309,8 @@ Your notebook should:
 
 ## Grading Rubric (100 points)
 
+Meeting all of the requirements earns a solid "B." Going above and beyond, or going especially deep into one or more parts of the assignment, moves your work into (potential) "A" territory.
+
 | Component | Points | Criteria |
 |-----------|--------|----------|
 | **Part 1: Embeddings** | 40 | 10+ methods implemented correctly, reasonable hyperparameters |
