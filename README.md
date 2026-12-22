@@ -316,10 +316,10 @@ Your notebook should:
 | **Part 3: Evaluation** | 20 | Document matching implemented, bar plot with error bars, analysis |
 | **Part 4: Essays** | 15 | Thoughtful, substantive reflection (300-500 words each) |
 
-**Bonus opportunities:**
-- Exceptionally insightful analysis (+5)
-- Creative additional visualizations (+3)
-- Thorough comparison of clustering methods (+2)
+**Bonus opportunities (+1 point each; bonus points are capped at +5 on every problem set):**
+- Exceptionally insightful analysis
+- Creative additional visualizations
+- Thorough comparison of clustering methods
 
 ---
 
