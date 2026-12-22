@@ -34,7 +34,7 @@ embeddings-llm-course/
 ## Conventions
 
 - Notebook opens in Colab via badge at top
-- Students fork via GitHub Classroom, not direct clone
+- Students work in the marimo version, `book/content/assignments/wikipedia.py` in the course repository, opened in molab. The `.ipynb` here is the older Jupyter version.
 - Start with 5,000 articles for development; scale up for final submission
 - Wikipedia data downloaded in notebook (not bundled)
 

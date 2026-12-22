@@ -1,10 +1,10 @@
 # Assignment 3: Exploring Document Embeddings
 
-> **Accept this assignment:** [GitHub Classroom Link](https://classroom.github.com/a/0ofsYcmO)
+> **Start here:** [Open the notebook](https://molab.marimo.io/github/ContextLab/llm-course/blob/main/book/content/assignments/wikipedia.py)
 >
 > **Due:** February 10, 2027 at 11:59 PM EST
 >
-> Click the link above to create your private repository for this assignment. Complete your work in Google Colab, then push your notebook to the repository before the deadline.
+> Click the link above to open the starter notebook in your browser. There is nothing to install.
 
 ---
 
@@ -280,17 +280,20 @@ Reflect on the deeper questions:
 
 ## Submission Guidelines
 
-### GitHub Classroom Submission
+### How to Submit
 
-1. **Accept the assignment** via the GitHub Classroom link above
-2. **Clone your repository**
-3. **Complete your work** in Google Colab
-4. **Push your notebook** to the repository before the deadline
+1. **Open the starter notebook**: [open it in molab](https://molab.marimo.io/github/ContextLab/llm-course/blob/main/book/content/assignments/wikipedia.py) and sign in with a Google or GitHub account. Press **Fork** to make your own copy, which molab saves for you.
+2. **Do the work** in that notebook.
+3. **Submit**: sign in with the button at the top of the notebook, then press **Submit** at the bottom. You can submit again until the deadline; your last submission counts.
+
+If the Submit button doesn't work, download the notebook from the notebook menu (a `.py` file) and upload it to this assignment on Canvas before the deadline. [More about submitting](https://context-lab.com/llm-course/assignments/).
+
+**Deadline**: February 10, 2027 at 11:59 PM EST
 
 ### Notebook Requirements
 
 Your notebook should:
-- Run completely in Google Colab with GPU runtime
+- Run completely in molab (a GPU helps with the transformer models)
 - Include all code to download data and install dependencies
 - Have clear markdown sections matching the assignment parts
 - Show all visualizations inline
@@ -331,7 +334,7 @@ Your notebook should:
 - Cache embeddings to avoid recomputation
 
 ### Computational Efficiency
-- Use GPU runtime in Colab for transformer models
+- Use a GPU for transformer models if you have one
 - Process documents in batches
 - For large models, consider `float16` precision
 
