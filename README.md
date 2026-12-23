@@ -1,10 +1,10 @@
 # Assignment 3: Exploring Document Embeddings
 
-> **Accept this assignment:** [GitHub Classroom Link](https://classroom.github.com/a/0ofsYcmO)
+> **Getting your repository:** GitHub will email you an invitation to your own private repository ([details below](#getting-your-repository))
 >
 > **Due:** February 10, 2027 at 11:59 PM EST
 >
-> Click the link above to create your private repository for this assignment. Complete your work in Google Colab, then push your notebook to the repository before the deadline.
+> Complete your work in Google Colab, then push your notebook to the repository before the deadline.
 
 ---
 
@@ -280,9 +280,11 @@ Reflect on the deeper questions:
 
 ## Submission Guidelines
 
-### GitHub Classroom Submission
+### Getting Your Repository
 
-1. **Accept the assignment** via the GitHub Classroom link above
+I'll make a private repository for you for this assignment, and GitHub will email you an invitation. You'll need to accept the invitation before you can see your repository (or push anything to it). If you can't find the email, try checking your spam folder. Invitations run out after a week, so if yours stops working, please let me know and I'll send you another one.
+
+1. **Accept the invitation**: Use the link in the email from GitHub
 2. **Clone your repository**
 3. **Complete your work** in Google Colab
 4. **Push your notebook** to the repository before the deadline

@@ -34,7 +34,7 @@ embeddings-llm-course/
 ## Conventions
 
 - Notebook opens in Colab via badge at top
-- Students fork via GitHub Classroom, not direct clone
+- Each student gets a private repository made from this template, by invitation
 - Start with 5,000 articles for development; scale up for final submission
 - Wikipedia data downloaded in notebook (not bundled)
 
