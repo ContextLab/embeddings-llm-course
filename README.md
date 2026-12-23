@@ -309,7 +309,7 @@ Your notebook should:
 
 ## Grading Rubric (100 points)
 
-Meeting all of the requirements earns a solid "B." Going above and beyond, or going especially deep into one or more parts of the assignment, moves your work into (potential) "A" territory.
+If you meet all of the requirements, you'll earn a solid "B." To move into (potential) "A" territory, you'll need to go above and beyond, or go especially deep into one or more parts of the assignment. If you're not sure what that might look like, please ask me!
 
 | Component | Points | Criteria |
 |-----------|--------|----------|
