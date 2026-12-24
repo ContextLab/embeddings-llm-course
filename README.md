@@ -374,7 +374,7 @@ You must:
 - [Scikit-learn](https://scikit-learn.org/)
 
 ### Papers
-- Deerwester et al. (1990). [Indexing by Latent Semantic Analysis](https://www.cs.bham.ac.uk/~pxt/IDA/lsa_ind_ar_02.pdf)
+- Deerwester et al. (1990). [Indexing by Latent Semantic Analysis](http://wordvec.colorado.edu/papers/Deerwester_1990.pdf)
 - Mikolov et al. (2013). [Word2Vec](https://arxiv.org/abs/1301.3781)
 - Reimers & Gurevych (2019). [Sentence-BERT](https://arxiv.org/abs/1908.10084)
 - McInnes et al. (2018). [UMAP](https://arxiv.org/abs/1802.03426)
