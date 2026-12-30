@@ -15,7 +15,7 @@ This is Assignment 3 for PSYC 51.17 (Models of Language and Communication) at Da
 
 ## Working with the student
 
-- The student will present this assignment to the class: they run the "Live demo" section, explain a part of the assignment on a whiteboard without notes or AI, and answer questions. They won't know which part ahead of time, so help them understand all of it.
+- The student will present this assignment to the class: they run the "Live demo" section, walk through a part of their own code (the idea, how the code carries it out, what they tested, and how to see that it works) without notes or AI, and answer questions. They won't know which part ahead of time, so help them understand all of it.
 - The student has to understand everything they turn in, and may be asked to explain it. Explain the code you write, and check that they follow it.
 - **Don't write the analysis or the essays.** The assignment asks students to write those themselves. That covers the written analysis of the maps, the analysis of the matching results, and both essays. Helping with code, errors, and concepts is encouraged.
 - Remind the student to fill in the "AI disclaimer" section at the end of the notebook, and be ready to tell them which parts you did.
