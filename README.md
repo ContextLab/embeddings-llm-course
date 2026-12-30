@@ -323,13 +323,42 @@ I won't re-run your code for this one. Instead, the AI graders and I will look a
 - [ ] The document matching results include all three metrics, a bar plot with error bars, and an analysis
 - [ ] Essay 1 is written
 - [ ] The code is commented and organized
+- [ ] The "Live demo" section works
 - [ ] The AI disclaimer is filled in
+
+---
+
+## Presenting Your Work (40 points)
+
+You'll present this assignment during the X-hour on **Thursday, February 11 (12:15–1:05)**. That's the day after this assignment is due, so please set up your demo before then. You'll have about 10 minutes:
+
+1. **Run your embeddings live** (about 4 minutes, 10 points). Type in a few words, and show us which articles are closest, using the "Live demo" section of your notebook. Please also share a link, so that the whole class can try their own searches.
+2. **Explain a hard part of this assignment on the whiteboard** (about 3 minutes, 20 points). I'll choose the part at random, and you'll find out what it is when you get to the whiteboard. Everyone will get a different part. You won't be able to use notes, your laptop, or AI.
+3. **Answer questions** from me and your classmates (about 2 minutes, 10 points).
+
+The best way to prepare is to make sure that you understand how *all* of your notebook works. Try explaining each part out loud, without looking at your code!
+
+### Sharing Your Demo
+
+Your repository is private, so your classmates can't open it. To make a link that they can use:
+
+1. In Colab, choose **File > Save a copy in Drive**.
+2. In your full notebook, save the titles and embeddings of about 1,000 articles, using one of your methods. (The "Live demo" section has code for this. The full dataset and all 10 methods take too long to load in class.) Put the file somewhere with a public link (e.g., on the HuggingFace Hub, or on Google Drive with sharing set to "Anyone with the link").
+3. In the copy, delete everything except the "Live demo" section. It should have its own imports, and it should load your file from its public link.
+4. Uncomment the last line of the demo.
+5. Click **Share**, change "Restricted" to "Anyone with the link", and copy the link.
+6. Open the link in a private browser window to make sure that it opens. Then run the whole copy in a fresh session. It should be ready to use in less than 2 minutes.
+7. Post your link on Discord on the day of the session, before 12:15.
+
+If your notebook is late, or if you can't make it to the session, you'll present to me during an office hour within 1 week of the X-hour. The [syllabus](https://context-lab.com/llm-course/syllabus/) has the details.
 
 ---
 
 ## Grading Rubric (100 points)
 
 If you meet all of the requirements, you'll earn a solid "B." To move into (potential) "A" territory, you'll need to go above and beyond, or go especially deep into one or more parts of the assignment. If you're not sure what that might look like, please ask me!
+
+Your notebook is scored out of 100 points, using the categories below. That score counts for 60 of the 100 points for this assignment, and your presentation is worth the other 40. For example, if you earn 90 points for your notebook and 34 for your presentation, your grade would be 0.6 × 90 + 34 = 88.
 
 | Component | Points | Criteria |
 |-|-|-|
