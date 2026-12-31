@@ -258,7 +258,7 @@ Bonus points are capped at +5 on every problem set, but since there are only fou
 
 ### Start Small
 
-Try each function on something tiny, where you can work out the right answer by hand. (For example, what should `matching_accuracy` return if every late half is an exact copy of its early half?) Then run it on the real articles.
+Try each function on something tiny, where you can work out the answer by hand. (For example, what should `matching_accuracy` return if every late half is an exact copy of its early half?) Then run it on the real articles.
 
 ### When Your Version Doesn't Match
 
@@ -279,7 +279,9 @@ Try each function on something tiny, where you can work out the right answer by 
 
 We won't talk about transformers in class until Lecture 15 (February 8), so the notebook explains what you need for MiniLM. If you'd rather wait until after that lecture to do that part, that's fine too.
 
-### Using GenAI Effectively
+---
+
+## Using AI
 
 You're encouraged to use ChatGPT, Claude, or Copilot to:
 - Debug errors and understand library APIs
@@ -290,6 +292,8 @@ You must:
 - Understand all of the code you submit
 - Write your own analysis and essays
 - Tell me what AI did, in your [AI disclaimer](#ai-disclaimer-statement)
+
+The [syllabus](https://context-lab.com/llm-course/syllabus/) has the full AI policy, including what happens if somebody doesn't follow it.
 
 ---
 
