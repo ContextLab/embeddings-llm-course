@@ -205,3 +205,8 @@ cython_debug/
 marimo/_static/
 marimo/_lsp/
 __marimo__/
+
+# Datasets and saved embeddings (GitHub won't accept files over 100 MB)
+*.pkl
+*.npy
+*.npz
