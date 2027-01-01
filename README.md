@@ -131,6 +131,8 @@ job.get_result()    # waits for it to finish, and then gives you 5
 
 When you call `add`, clustrix packs up the function and its inputs, sends them to a computer at Hugging Face, runs the function there, and sends back whatever it returns. We call this a *job*. The `async_submit=True` part lets you keep using your notebook while the job runs.
 
+clustrix prints a message as soon as you start a job, and keeps you posted as it runs: when your job has been sent (with a link to it), when it's waiting for a computer, when it starts running, and when it's done. If you run other cells in the meantime, some of these messages might show up under those cells instead.
+
 The other computer starts out empty. It doesn't have your files, so your function needs to get its data through its inputs (or download it).
 
 #### Choosing Your Settings
