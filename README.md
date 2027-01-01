@@ -18,6 +18,15 @@ Then you'll put the packages to work. You'll train them on up to a million Wikip
 
 I designed this to be about a week of work, and you'll have two weeks to do it (January 27 to February 10). That assumes you're using AI tools to help with the code. The notebook has a lot of code already written, so that you can spend your time on the parts that do the interesting work.
 
+### Try It First
+
+Before you start coding, I'd suggest spending a few minutes with two of my demos:
+
+- **[Topic modeling](https://context-lab.com/llm-course/demos/topic-modeling/)** (for LSA and LDA). Press "Find topics", and then drag the timeline back to sweep 0. All of the topics look about the same there. When do they start to make sense? Then switch to LSA, and look up "bank" under "Similar words". With 100 dimensions, the closest words are about finance. What happens when you slide that down to 5?
+- **[Text embeddings](https://context-lab.com/llm-course/demos/embeddings/?data=things&method=pca&dims=2)** (for the maps in Part 2). Look at the scores under "What did the picture keep?" for PCA, and then switch to UMAP. Which score changes a lot, and which one barely moves?
+
+The LDA demo learns its topics in a different way from the one you'll build (it's called Gibbs sampling), but the idea is the same.
+
 ## Learning Objectives
 
 By the end of this assignment, you will be able to:
@@ -188,7 +197,7 @@ Here's what the settings mean:
 3. Try the small `add` example first, to make sure that you're connected.
 4. Start a job with 10,000 articles, to make sure that your code works there too. Then start one with 1,000,000.
 
-One full run usually takes between 25 minutes and an hour, and costs less than 5 cents. Some of these computers are slower than others, so yours might take longer. Your job will stop after 3 hours, which would cost about 9 cents. You can spend up to 50 cents in total on this assignment. To check your limit and what you've spent so far, run the cell in the notebook that calls `clustrix.huggingface_spending()`. (Your limit is part of your group's name.) If you reach your limit, Hugging Face will stop your jobs and won't start new ones. If that happens, please let me know. Your job keeps going even if Colab disconnects, and the notebook shows you how to get your results afterward.
+One full run usually takes between 25 minutes and an hour, and costs less than 5 cents. Some of these computers are slower than others, so yours might take longer. Your job will stop after 3 hours, which would cost about 9 cents. You can spend up to 50 cents in total on this assignment. To check your limit and what you've spent this month, run the cell in the notebook that calls `clustrix.huggingface_spending()`. (The count starts over on February 1, so add on anything you spent in January.) (Your limit is part of your group's name.) If you reach your limit, Hugging Face will stop your jobs and won't start new ones. If that happens, please let me know. Your job keeps going even if Colab disconnects, and the notebook shows you how to get your results afterward.
 
 ### Deliverables for Part 3
 - Your code, and the results from your Hugging Face job, for LSA, LDA, and Word2Vec (with at least three different numbers of training articles), plus MiniLM
@@ -224,7 +233,7 @@ Your repository already has a notebook in it, called `Assignment3_Wikipedia_Embe
 
 1. Go to your repository on GitHub and click on `Assignment3_Wikipedia_Embeddings.ipynb`. Then click the "Open in Colab" badge at the top.
 2. Click **Copy to Drive** (at the top of the page). The badge opens the class template, which you can't save changes to, so do this *before* you start working.
-3. Work on your copy. When you're ready to turn it in, choose **Runtime > Run all**, and make sure that everything runs without any errors.
+3. Work on your copy. When you're ready to turn it in, check that everything up to section 3.2 runs without any errors: click on the first code cell in 3.2 (the one that logs you in), and then choose **Runtime > Restart session** followed by **Runtime > Run before**. Please don't use "Run all" for this one! It would stop at the cells where you need to paste your token and click **Apply**, and it could start (and pay for) your Hugging Face job all over again. Just keep the outputs that you already have from 3.2 on.
 4. Choose **File > Save a copy in GitHub**. Select your repository and the `main` branch, change the file path to `Assignment3_Wikipedia_Embeddings.ipynb` (Colab adds "Copy_of_" to the beginning), and click **OK**.
 
 The first time you do this, Colab will ask to connect to your GitHub account. If your repository isn't in the list, open Colab's settings (the gear icon), click **GitHub**, and check "Access private repositories and organizations".
@@ -254,13 +263,13 @@ Please fill in the "AI disclaimer" section at the end of your notebook. In a few
 
 ### Notebook Requirements
 
-Your notebook should run from start to finish in Google Colab with a GPU runtime. That includes the code for downloading the data and installing any libraries you need. Use markdown headings that match the parts of the assignment.
+Your notebook should run in order, from top to bottom, in Google Colab with a GPU runtime. (In 3.2, you'll need to paste your token and click **Apply**, so run those cells one at a time.) That includes the code for downloading the data and installing any libraries you need. Use markdown headings that match the parts of the assignment.
 
 I won't re-run your code for this one. Instead, the AI graders and I will look at whatever is saved in your notebook, so **please make sure that all of your outputs are there when you submit**. Figures need to be saved as ordinary pictures (e.g., from matplotlib, or DataMapPlot's static plots). An interactive figure (e.g., from plotly) won't show up unless you also save a static copy.
 
 ### Before You Submit
 
-- [ ] The notebook runs from start to finish without errors, and all of its outputs (including the figures) are saved
+- [ ] The notebook runs in order without errors (you don't need to run your Hugging Face job again), and all of its outputs (including the figures) are saved
 - [ ] You've built the core of all four embedding methods and all three kinds of maps, and compared each one with a packaged version
 - [ ] You've answered the questions in the notebook, and explained your settings
 - [ ] There's a figure and a table that compare the maps, a HyperTools figure, and a labeled DataMapPlot
@@ -342,7 +351,8 @@ Try each function on something tiny, where you can work out the answer by hand. 
 - Print the shapes. Most mistakes show up there.
 - Compare one step at a time with a version that you work out by hand, using two or three articles.
 - Check the sign, the order of the dimensions, and whether you subtracted the mean.
-- For Word2Vec and UMAP, remember that you're not looking for a perfect match.
+- For Word2Vec and the UMAP map, remember that you're not looking for a perfect match. (Your UMAP *graph* should match almost exactly, though.)
+- Your scores will be lower in the Hugging Face job than they were in 3.1, even with the same number of training articles. The job has 5,000 late halves to choose from, instead of 1,000. So only plot the results from your job.
 
 ### Recommended Timeline
 
@@ -354,13 +364,13 @@ Try each function on something tiny, where you can work out the answer by hand. 
 | 6 | Run your Hugging Face job, and write your explanations and essay |
 | 7 | Clean up, check that everything runs, submit |
 
-We won't talk about transformers in class until Lecture 15 (February 8), so the notebook explains what you need for MiniLM. Please don't wait for that lecture to get started! It's only two days before the assignment is due.
+We'll get a quick preview of transformers in Lecture 12 (February 1), but we won't go through how they work until Lecture 15 (February 8). The notebook explains what you need for MiniLM. Please don't wait for that lecture to get started! It's only two days before the assignment is due.
 
 ---
 
 ## Using AI
 
-You're encouraged to use ChatGPT, Claude, or Copilot to:
+You're encouraged to use Claude, ChatGPT, Gemini, or any other AI tool (including models that run on your own computer) ([here's how to set one up](https://context-lab.com/llm-course/coding-agents/)) to:
 - Debug errors and understand library APIs
 - Generate boilerplate code
 - Explain concepts from papers
