@@ -27,9 +27,9 @@ This is Assignment 3 for PSYC 51.17 (Models of Language and Communication) at Da
 
 - It's designed for Google Colab with a GPU runtime. It should run from top to bottom without errors, and its outputs need to be saved in the file.
 - The articles are streamed, so there's no dataset to download. Parts 1 and 2 use 1,500 articles.
-- Part 3 writes the student's code to `matching.py`, runs it in Colab with 10,000 training articles, and then runs the same file as a Hugging Face job with up to 1,000,000.
+- Part 3 writes the student's code to `matching.py`, runs it in Colab with 10,000 training articles, and then uses [clustrix](https://clustrix.readthedocs.io/en/latest/) to run the same file as a Hugging Face job with up to 1,000,000.
 - **Jobs cost money, and the course pays for them.** Ask the student before starting one. Use the `cpu-upgrade` machine, keep the `timeout`, and don't start more than one at a time. The limit is 50 cents per student for the whole assignment.
-- Never put a Hugging Face token in the notebook, in a file, or in the chat. Use `notebook_login()`.
+- Never put a Hugging Face token in the notebook, in a file, or in the chat. The notebook has a login cell, which asks for it without showing it.
 - Don't commit saved embeddings, `matching.py`'s temporary files, or API keys. (`.gitignore` covers `.pkl`, `.npy`, and `.npz` files.)
 
 ## Technical notes
